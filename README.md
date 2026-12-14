@@ -1,7 +1,7 @@
 # lucid-ui
 Lucid Framework Components for Vuejs3.x
 <p align="center">
-  <img width="600px" src="http://82.156.141.123:8080/lucid-logo.svg" />
+  <img width="600px" src="http://www.lucidui.cn/lucid-logo.svg" />
 </p>
 
 ***⚠️ 此仓库的迭代记录主要在gitee 请访问[这里](https://gitee.com/w12w.com/lucid)来查看Gitee仓库***
