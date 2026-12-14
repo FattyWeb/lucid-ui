@@ -8,7 +8,7 @@ Lucid Framework Components for Vuejs3.x
 
 ## Documentation
 
-[lucid-ui 点击预览](http://82.156.141.123:8080)
+[lucid-ui 点击预览](http://www.lucidui.cn)
 
 ## Status: Beta
 
